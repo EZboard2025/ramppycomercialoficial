@@ -4,7 +4,7 @@ import { useLocale, localizeHref } from "@/i18n/LocaleContext";
 
 const strings = {
   pt: {
-    tagline: "O ecossistema completo de vendas com IA. Treine, analise e evolua seu time de vendas.",
+    tagline: "A aceleradora comercial com IA. Aumentamos em 70% a conversão do seu time.",
     product: "Produto",
     resources: "Recursos",
     company: "Empresa",
@@ -34,7 +34,7 @@ const strings = {
     ],
   },
   en: {
-    tagline: "The complete AI sales ecosystem. Train, analyze and grow your sales team.",
+    tagline: "The AI sales accelerator. We raise your team's conversion by 70%.",
     product: "Product",
     resources: "Resources",
     company: "Company",

@@ -15,9 +15,9 @@ import { buildMetadata, SITE_URL } from "@/lib/seo";
 export const metadata = buildMetadata({
   locale: "en",
   path: "/",
-  title: "Ramppy — Sales simulation for hiring sales reps",
+  title: "Ramppy: the AI sales accelerator",
   description:
-    "Watch candidates sell before you hire them: they run a real sale with a synthetic customer and you get a score per stage and a ranking. Then the same AI trains and scores the team you already have.",
+    "We raise your sales team's conversion by 70%. Your team trains by selling to synthetic customers, scored stage by stage, and you watch candidates sell before you hire them.",
 });
 
 const organizationLd = {
@@ -47,7 +47,7 @@ const softwareLd = {
   applicationCategory: "BusinessApplication",
   operatingSystem: "Web",
   description:
-    "AI sales platform: hiring simulation to evaluate sales candidates, training journeys and sales team tracking.",
+    "AI sales accelerator: raises sales team conversion with hiring simulation to evaluate candidates, training journeys and team tracking.",
 };
 
 export default function HomeEn() {

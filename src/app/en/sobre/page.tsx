@@ -7,7 +7,7 @@ export const metadata = buildMetadata({
   path: "/sobre",
   title: "About | Ramppy",
   description:
-    "The story of Ramppy — from a 52-hour hackathon to the AI sales platform helping Brazilian teams ramp up faster and sell more.",
+    "The story of Ramppy — from a 52-hour hackathon to the AI sales accelerator helping Brazilian teams ramp up faster and sell more.",
 });
 
 export default function Page() {

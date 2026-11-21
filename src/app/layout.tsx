@@ -7,9 +7,9 @@ import BackToTop from "@/components/BackToTop";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Ramppy — Simulação de vendas para contratar vendedores",
+  title: "Ramppy: aceleradora comercial com IA",
   description:
-    "Veja o candidato vender antes de contratar: ele conduz uma venda real com um cliente sintético e você recebe nota por etapa e ranking. Depois, a mesma IA treina e avalia o time que já está em campo.",
+    "Aumentamos em 70% a conversão do seu time de vendas. Seu time treina vendendo para clientes sintéticos, com nota por etapa, e você vê o candidato vender antes de contratar.",
   applicationName: "Ramppy",
   icons: {
     icon: "/images/ramppy-favicon.png",
@@ -17,9 +17,9 @@ export const metadata: Metadata = {
     apple: "/images/ramppy-favicon-apple.png",
   },
   openGraph: {
-    title: "Ramppy — Simulação de vendas para contratar vendedores",
+    title: "Ramppy: aceleradora comercial com IA",
     description:
-      "Veja o candidato vender antes de contratar. Depois, a mesma IA treina e avalia o time que já está em campo.",
+      "Aumentamos em 70% a conversão do seu time de vendas.",
     url: SITE_URL,
     siteName: "Ramppy",
     locale: "pt_BR",
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ramppy — Simulação de vendas para contratar vendedores",
+    title: "Ramppy: aceleradora comercial com IA",
     description:
-      "Veja o candidato vender antes de contratar. Depois, a mesma IA treina e avalia o time que já está em campo.",
+      "Aumentamos em 70% a conversão do seu time de vendas.",
     images: [DEFAULT_OG_IMAGE],
   },
   robots: {

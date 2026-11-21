@@ -18,9 +18,9 @@ import { buildMetadata, SITE_URL } from "@/lib/seo";
 export const metadata = buildMetadata({
   locale: "pt",
   path: "/",
-  title: "Ramppy — Simulação de vendas para contratar vendedores",
+  title: "Ramppy: aceleradora comercial com IA",
   description:
-    "Veja o candidato vender antes de contratar: ele conduz uma venda real com um cliente sintético e você recebe nota por etapa e ranking. Depois, a mesma IA treina e avalia o time que já está em campo.",
+    "Aumentamos em 70% a conversão do seu time de vendas. Seu time treina vendendo para clientes sintéticos, com nota por etapa, e você vê o candidato vender antes de contratar.",
 });
 
 const organizationLd = {
@@ -50,7 +50,7 @@ const softwareLd = {
   applicationCategory: "BusinessApplication",
   operatingSystem: "Web",
   description:
-    "Plataforma de vendas com IA: simulação de contratação para avaliar candidatos a vendedor, treinamento em jornadas e acompanhamento de times comerciais.",
+    "Aceleradora comercial com IA: aumenta a conversão do time de vendas com simulação de contratação para avaliar candidatos, treinamento em jornadas e acompanhamento do time.",
 };
 
 export default function Home() {
