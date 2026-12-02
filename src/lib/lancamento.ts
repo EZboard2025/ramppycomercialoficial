@@ -3,7 +3,9 @@
 // troque para false: o hero volta ao de empresa e a página /diagnostico continua no ar, pelo menu.
 // Inglês e espanhol nunca mudam: o Diagnóstico é só para o Brasil.
 
-export const LANCAMENTO_DIAGNOSTICO = true;
+// Desligado em 2026-12-02 (dono: o hero "tava configurado pro diagnóstico e agora eu tirei"): o hero voltou ao de
+// empresa. A faixa de clientes no topo do hero ficou, agora independente desta chave (ClientsMarquee.faixaNoTopoDoHero).
+export const LANCAMENTO_DIAGNOSTICO = false;
 
 /** Entrada do Diagnóstico. A raiz do subdomínio é o tráfego orgânico: não entra no teste das landings dos anúncios. */
 export const DIAGNOSTICO_URL = "https://diagnostico.ramppy.site/";

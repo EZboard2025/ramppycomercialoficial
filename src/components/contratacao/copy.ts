@@ -93,7 +93,7 @@ export const CONTRATACAO_COPY: Record<Locale, Copy> = {
       micNote: "Autorize o microfone quando o navegador pedir.",
       speaking: "Falando",
       scoreTitle: "Avaliação do candidato",
-      scoreSub: "Júlia Andrade · 5 categorias · 13 critérios",
+      scoreSub: "Júlia Andrade · 5 categorias · 14 critérios",
       categories: [
         "Abertura e Condução",
         "Qualificação",
@@ -165,7 +165,7 @@ export const CONTRATACAO_COPY: Record<Locale, Copy> = {
       micNote: "Allow the microphone when your browser asks.",
       speaking: "Speaking",
       scoreTitle: "Candidate evaluation",
-      scoreSub: "Júlia Andrade · 5 categories · 13 criteria",
+      scoreSub: "Júlia Andrade · 5 categories · 14 criteria",
       categories: [
         "Opening and Control",
         "Qualification",
@@ -237,7 +237,7 @@ export const CONTRATACAO_COPY: Record<Locale, Copy> = {
       micNote: "Autoriza el micrófono cuando el navegador lo pida.",
       speaking: "Hablando",
       scoreTitle: "Evaluación del candidato",
-      scoreSub: "Júlia Andrade · 5 categorías · 13 criterios",
+      scoreSub: "Júlia Andrade · 5 categorías · 14 criterios",
       categories: [
         "Apertura y Conducción",
         "Calificación",

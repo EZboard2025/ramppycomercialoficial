@@ -88,7 +88,7 @@ export const ajudaStrings: { pt: AjudaLocaleStrings; en: AjudaLocaleStrings; es:
           {
             question: "Como é calculada a nota da call?",
             answer:
-              "A IA avalia a conversa inteira em 5 categorias: abertura, qualificação, solução, objeções e encerramento, com 13 critérios no total. Cada categoria recebe uma nota de 0 a 10, com o porquê e o que fazer diferente na próxima.",
+              "A IA avalia a conversa inteira em 5 categorias: abertura, qualificação, solução, objeções e encerramento, com 14 critérios no total. Cada categoria recebe uma nota de 0 a 10, com o porquê e o que fazer diferente na próxima. A metodologia completa, com uma avaliação real para abrir, está em ramppy.com/metodologia.",
           },
         ],
       },
@@ -206,7 +206,7 @@ export const ajudaStrings: { pt: AjudaLocaleStrings; en: AjudaLocaleStrings; es:
           {
             question: "How is the call score calculated?",
             answer:
-              "The AI evaluates the whole conversation in 5 categories: opening, qualification, solution, objections and closing, with 13 criteria in total. Each category gets a score from 0 to 10, with the why and what to do differently next time.",
+              "The AI evaluates the whole conversation in 5 categories: opening, qualification, solution, objections and closing, with 14 criteria in total. Each category gets a score from 0 to 10, with the why and what to do differently next time. The full methodology, with a real evaluation you can open, is at ramppy.com/en/metodologia.",
           },
         ],
       },
@@ -324,7 +324,7 @@ export const ajudaStrings: { pt: AjudaLocaleStrings; en: AjudaLocaleStrings; es:
           {
             question: "¿Cómo se calcula la nota de la llamada?",
             answer:
-              "La IA evalúa toda la conversación en 5 categorías: apertura, calificación, solución, objeciones y cierre, con 13 criterios en total. Cada categoría recibe una nota de 0 a 10, con el porqué y qué hacer distinto la próxima vez.",
+              "La IA evalúa toda la conversación en 5 categorías: apertura, calificación, solución, objeciones y cierre, con 14 criterios en total. Cada categoría recibe una nota de 0 a 10, con el porqué y qué hacer distinto la próxima vez. La metodología completa, con una evaluación real para abrir, está en ramppy.com/es/metodologia.",
           },
         ],
       },

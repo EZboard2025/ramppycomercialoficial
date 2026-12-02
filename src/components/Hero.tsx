@@ -3,8 +3,8 @@ import { useEffect, useState } from "react";
 import SectionWrapper from "./SectionWrapper";
 import { useLocale, localizeHref } from "@/i18n/LocaleContext";
 import { DIAGNOSTICO_VSL_URL, LANCAMENTO_DIAGNOSTICO } from "@/lib/lancamento";
-import { LogoLoop } from "./PartnersMarquee";
-import { clientes, clientesLabel } from "./ClientsMarquee";
+import { LogoLoop, LogoTrack } from "./PartnersMarquee";
+import { clientes, clientesLabel, faixaNoTopoDoHero } from "./ClientsMarquee";
 
 // No topo do hero, no celular, os logos ficam menores que na faixa (a frase continua sendo o maior elemento)
 const ALTURA_NO_HERO: Record<string, string> = {
@@ -15,6 +15,18 @@ const ALTURA_NO_HERO: Record<string, string> = {
   "Grupo Escalar": "h-[15px]",
 };
 const clientesNoHero = clientes.map((c) => ({ ...c, url: undefined, altura: ALTURA_NO_HERO[c.name] ?? "h-5" }));
+
+// No topo do hero, no desktop, a faixa ocupa o vão que já existia entre o menu e o vídeo: logos um pouco menores que
+// os da faixa antiga, para o texto e o vídeo ficarem exatamente onde estavam (a primeira versão empurrou o hero 165 px
+// e cortou o vídeo numa tela de 1920 x 990).
+const ALTURA_NO_TOPO_DESKTOP: Record<string, string> = {
+  Zoppy: "h-7",
+  "G4 Educação": "h-9",
+  Allu: "h-8",
+  Sambatech: "h-6",
+  "Grupo Escalar": "h-[22px]",
+};
+const clientesNoTopoDesktop = clientes.map((c) => ({ ...c, altura: ALTURA_NO_TOPO_DESKTOP[c.name] ?? "h-7" }));
 
 function useTypewriter(
   phrases: readonly (readonly string[])[],
@@ -90,63 +102,67 @@ function Cursor() {
 }
 
 const strings = {
+  // Hero de empresa em português: aceleração comercial do time e contratação (dono, 2026-12-02: "o copy tá só pra
+  // contratação, coloca algo de aceleração comercial"). Cada frase cabe em 2 linhas (o H1 reserva 2.1em).
   pt: {
     socialProof: "Aumente em até 46% suas conversões",
     h1MobileVariants: [
-      ["Antes de contratar,", "veja ", "vender."],
+      ["Aumente a", "sua ", "conversão."],
       ["Contrate quem", "vende ", "mais."],
-      ["Sem achismo.", "Só ", "dados."],
       ["Treine melhor.", "Venda ", "mais."],
+      ["Antes de contratar,", "veja ", "vender."],
     ] as const,
     h1DesktopVariants: [
+      ["Aumente a ", "conversão", " do seu ", "time comercial."],
+      ["Contrate quem ", "vende", ". Acelere quem ", "já vende."],
+      ["Seu time ", "treina", " a venda antes de ", "vender."],
       ["Veja o candidato ", "vender", " antes de ", "contratar."],
-      ["Contrate quem ", "vende", ", não quem ", "entrevista bem."],
-      ["Pare de descobrir se ", "vende", " depois de ", "contratar."],
-      ["Transforme a ", "performance", " do seu time ", "comercial."],
     ] as const,
-    subtitleMobile: "O candidato vende para um cliente sintético. A nota chega antes da entrevista.",
+    subtitleMobile: "Treine o time e teste candidatos com um cliente sintético. A nota sai na hora.",
     subtitleDesktop:
-      "Simulação de vendas com IA para contratar melhor: o candidato vende para um cliente sintético e a nota chega antes da entrevista. Depois, o mesmo motor treina e avalia quem já está no time.",
+      "Simulação de vendas com IA para acelerar o seu time comercial e contratar melhor. Cada vendedor treina com um cliente sintético até bater a nota, e o candidato faz a mesma simulação antes da entrevista.",
     ctaPrimary: "Calcular ROI",
     ctaSecondary: "Ver como funciona",
   },
+  // Inglés y español con el mismo mensaje del portugués: aceleración comercial y contratación (dono, 2026-12-02:
+  // "deixa o site atualizado em inglês e espanhol"). Cada frase cabe en 2 líneas en cualquier ancho.
   es: {
     socialProof: "Aumenta hasta un 46% tus conversiones",
     h1MobileVariants: [
-      ["Míralo vender.", "Luego ", "decide."],
-      ["Contrata a quien", "vende ", "más."],
-      ["Sin corazonadas.", "Solo ", "datos."],
+      ["Aumenta", "tu ", "conversión."],
+      ["Contrata a", "quien ", "vende."],
       ["Entrena mejor.", "Vende ", "más."],
+      ["Míralo vender.", "Luego ", "decide."],
     ] as const,
     h1DesktopVariants: [
+      ["Aumenta la ", "conversión", " de tu ", "equipo comercial."],
+      ["Contrata a quien ", "vende", ". Acelera a quien ", "ya vende."],
+      ["Tu equipo ", "practica", " la venta antes de ", "vender."],
       ["Mira al candidato ", "vender", " antes de ", "contratarlo."],
-      ["Contrata a quien ", "vende", ", no a quien ", "entrevista bien."],
-      ["Deja de descubrir si ", "vende", " después de ", "contratar."],
-      ["Transforma el ", "rendimiento", " de tu equipo ", "comercial."],
     ] as const,
-    subtitleMobile: "El candidato le vende a un cliente sintético. La nota llega antes de la entrevista.",
+    subtitleMobile: "Entrena al equipo y evalúa candidatos con un cliente sintético. La nota llega al instante.",
     subtitleDesktop:
-      "Simulación de ventas con IA para contratar mejor: el candidato le vende a un cliente sintético y la nota llega antes de la entrevista. Después, el mismo motor entrena y evalúa a tu equipo.",
+      "Simulación de ventas con IA para acelerar a tu equipo comercial y contratar mejor. Cada vendedor entrena con un cliente sintético hasta alcanzar la nota, y el candidato hace la misma simulación antes de la entrevista.",
     ctaPrimary: "Calcular ROI",
     ctaSecondary: "Ver cómo funciona",
   },
   en: {
     socialProof: "Boost your conversions by up to 46%",
     h1MobileVariants: [
-      ["Simulate the sale.", "Then ", "hire."],
-      ["Hire the ones who", "really ", "sell."],
-      ["No more guessing.", "Hire on ", "data."],
+      ["Boost your", "close ", "rate."],
+      ["Hire the reps", "who ", "sell."],
       ["Train better.", "Sell ", "more."],
+      ["See them sell.", "Then ", "hire."],
     ] as const,
     h1DesktopVariants: [
+      ["Boost your ", "sales team's", " ", "conversion."],
+      ["Hire people who ", "sell", ". Speed up those who ", "already do."],
+      ["Your team ", "practices", " the sale before ", "it's real."],
       ["Watch candidates ", "sell", " before you ", "hire them."],
-      ["Hire who ", "sells", ", not who ", "interviews well."],
-      ["Know they can ", "sell", " before the ", "offer."],
-      ["Transform the ", "performance", " of your ", "sales team."],
     ] as const,
-    subtitleMobile: "Candidates sell to a synthetic customer. The score lands before the interview.",
+    subtitleMobile: "Train your team and test candidates with a synthetic customer. Scores come in right away.",
     subtitleDesktop:
-      "AI sales simulation for better hiring: candidates sell to a synthetic customer and the score lands before the interview. Then the same engine trains and scores the team you already have.",
+      "AI sales simulation to accelerate your sales team and hire better. Every rep trains with a synthetic customer until they hit the target score, and candidates take the same simulation before the interview.",
     ctaPrimary: "Calculate ROI",
     ctaSecondary: "See how it works",
   },
@@ -182,6 +198,7 @@ const lancamentoPt = {
 export default function Hero() {
   const locale = useLocale();
   const lancamento = LANCAMENTO_DIAGNOSTICO && locale === "pt";
+  const faixaNoTopo = faixaNoTopoDoHero(locale);
   const base = strings[locale];
   const t = lancamento
     ? { ...base, ...lancamentoPt }
@@ -198,23 +215,35 @@ export default function Hero() {
 
   return (
     <SectionWrapper className="overflow-visible">
-      <div className="py-6 md:py-24 lg:py-32">
+      <div className={faixaNoTopo ? "pt-6 pb-6 md:pt-6 md:pb-24 lg:pb-32" : "py-6 md:py-24 lg:py-32"}>
+        {/* No desktop, a faixa de clientes no topo do hero, como no celular (dono, 2026-12-02: "coloca isso no topo do
+            site no desktop também"). Antes ela era a faixa logo abaixo do hero. */}
+        {/* O respiro até o hero cresce com a largura da tela (4,5vw: 86 px em 1920, 65 px em 1440), e o vídeo ainda cabe
+            inteiro numa tela de 1920 x 990. O texto desce mais 2vw que o vídeo (abaixo), para o título não colar nos logos
+            sem empurrar o vídeo para fora da tela. */}
+        {faixaNoTopo && (
+          <div className="hidden md:block mb-10 lg:mb-[4.5vw]">
+            <p className="text-center text-xs font-semibold uppercase tracking-wider text-text-secondary/70 mb-4">{clientesLabel[locale]}</p>
+            <LogoTrack logos={clientesNoTopoDesktop} reverso />
+          </div>
+        )}
+
         {/* No lançamento o texto fica no meio da altura do vídeo (as quatro frases têm 2 linhas, nada pula) */}
         <div className={`flex flex-col lg:flex-row items-start ${lancamento ? "lg:items-center" : ""} gap-10 md:gap-8 lg:gap-[5%]`}>
           {/* Left: Text Content */}
-          <div className="lg:w-[33%] xl:w-[33%] shrink-0 mt-[10px] md:mt-0">
-            {/* Lançamento, só no celular: o carrossel de clientes no lugar da pílula (no desktop ele é a faixa abaixo do hero) */}
-            {lancamento && (
+          <div className={`lg:w-[33%] xl:w-[33%] shrink-0 mt-[10px] md:mt-0 ${faixaNoTopo ? "lg:pt-[2vw]" : ""}`}>
+            {/* No celular: o carrossel de clientes no lugar da pílula (no desktop ele fica no topo do hero, acima) */}
+            {faixaNoTopo && (
               <div className="md:hidden mb-11">
                 <p className="text-[11px] font-semibold uppercase tracking-wider text-text-secondary/70 mb-3">
-                  {clientesLabel.pt}
+                  {clientesLabel[locale]}
                 </p>
                 <LogoLoop logos={clientesNoHero} margem="-mx-6" espaco="px-6" />
               </div>
             )}
 
             {/* Social proof badge - mobile only */}
-            <div className={`${lancamento ? "hidden" : "md:hidden inline-flex"} items-center gap-2.5 bg-surface-hover/60 border border-border-light/60 rounded-full px-4 py-2 mb-6`}>
+            <div className={`${faixaNoTopo ? "hidden" : "md:hidden inline-flex"} items-center gap-2.5 bg-surface-hover/60 border border-border-light/60 rounded-full px-4 py-2 mb-6`}>
               <div className="flex -space-x-2">
                 <img src="/images/Gabriel Gomide.png" alt="Gabriel" className="w-7 h-7 rounded-full border-2 border-white object-cover" />
                 <img src="/images/1769295670916.jpg" alt="Arthur" className="w-7 h-7 rounded-full border-2 border-white object-cover" />
@@ -282,7 +311,7 @@ export default function Hero() {
                 loop
                 muted
                 playsInline
-                className="w-full h-auto block object-cover scale-[1.02] transition-opacity duration-400"
+                className="w-full h-auto aspect-[25/16] block object-cover scale-[1.02] transition-opacity duration-400"
                 style={{ marginLeft: "-1%" }}
                 preload="auto"
               >

@@ -4,6 +4,7 @@ import ClientsMarquee from "@/components/ClientsMarquee";
 import PartnersMarquee from "@/components/PartnersMarquee";
 import Features from "@/components/Features";
 import RoiCalculator from "@/components/RoiCalculator";
+import MetodologiaHome from "@/components/MetodologiaHome";
 import HowItWorks from "@/components/HowItWorks";
 import Pricing from "@/components/Pricing";
 import Footer from "@/components/Footer";
@@ -63,6 +64,7 @@ export default function HomeEs() {
           <ClientsMarquee />
           <PartnersMarquee />
           <Features />
+          <MetodologiaHome locale="es" />
           <RoiCalculator />
           <HowItWorks />
           <Pricing />

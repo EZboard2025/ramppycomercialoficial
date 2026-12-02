@@ -1,0 +1,299 @@
+{
+ "nota": 8.4,
+ "categorias": {
+  "abertura": {
+   "nota": 7,
+   "criterios": {
+    "apresentacao_clara": {
+     "nota": 7,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "My name is Gabriel Gomide, I'm, uh, on the sales team here at Ramppy and I wanted to walk you through a little more of the platform.",
+       "minuto": "0:08"
+      }
+     ],
+     "para10": "You needed a hook tied to the customer's role or situation, one he would recognize in his reply."
+    },
+    "rapport_inicial": {
+     "nota": 7,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "Hey, Thiago, how's it going?",
+       "minuto": "0:02"
+      },
+      {
+       "quem": "vendedor",
+       "texto": "Good to be talking with you, alright?",
+       "minuto": "0:08"
+      }
+     ],
+     "para10": "You needed your approach to relax the customer enough that he would joke around or share something personal."
+    },
+    "objetivo_call": {
+     "nota": 7,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "an alignment meeting here, it'll be about 30 minutes or so, okay? Just so I can understand you and how to help you in a, in a-- a better way.",
+       "minuto": "0:26"
+      }
+     ],
+     "para10": "You needed to spell out the decision expected by the end of the call and get the customer to agree out loud."
+    }
+   }
+  },
+  "qualificacao": {
+   "nota": 8,
+   "criterios": {
+    "perguntas_estrategicas": {
+     "nota": 8,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "Can you walk me through how your sales team works today?",
+       "minuto": "0:26"
+      },
+      {
+       "quem": "vendedor",
+       "texto": "How does the hiring side work today?",
+       "minuto": "0:57"
+      }
+     ],
+     "para10": "You needed a question that made the customer see the problem as bigger than he thought, with an explicit shift in how he saw it."
+    },
+    "adaptacao_discurso": {
+     "nota": 8,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "I'm asking you this precisely because I, as an analyst, spotted a few bottlenecks in your operation and I wanted to see if you agree.",
+       "minuto": "2:00"
+      },
+      {
+       "quem": "vendedor",
+       "texto": "Ramppy, it's a training tool, which is what I think makes complete sense for you.",
+       "minuto": "3:39"
+      }
+     ],
+     "para10": "Build every part of your pitch from the customer's answers, with no scripted lines at all."
+    },
+    "conhecimento_icp": {
+     "nota": 8,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "minuto": "2:00",
+       "texto": "You're handing the guy a playbook that's sometimes 20, 25 pages long to go through. He's going to do it half-heartedly and, when it's time to apply it, on the real call, he won't even remember what was written."
+      }
+     ],
+     "para10": "You needed pinpoint references to KPIs or internal players specific to his segment."
+    },
+    "sinais_interesse": {
+     "nota": 8,
+     "falas": [
+      {
+       "quem": "cliente",
+       "texto": "Go ahead and explain. But get straight to the point, Gabriel.",
+       "minuto": "4:09"
+      },
+      {
+       "quem": "cliente",
+       "texto": "Looking at the return makes sense, yes. Right now I need to see clearly what changes in conversion and in the time the manager spends training.",
+       "minuto": "7:08"
+      }
+     ],
+     "para10": "You needed to name a signal out loud and get the customer to confirm it."
+    }
+   }
+  },
+  "solucao": {
+   "nota": 9,
+   "criterios": {
+    "conexao_dor_beneficio": {
+     "nota": 9,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "Ramppy, it's a training tool... to train and upskill reps without taking up the manager's time... to bring higher conversion at the end of onboarding.",
+       "minuto": "3:39"
+      },
+      {
+       "quem": "cliente",
+       "texto": "I can see how this could take some of the weight off onboarding and get people better prepared before they go live.",
+       "minuto": "6:40"
+      }
+     ],
+     "para10": "You needed the customer to say, in his own words, that the solution fits his exact case before the next step."
+    },
+    "argumentos_valor": {
+     "nota": 9,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "I'm saying this based on a real case that happened with us.",
+       "minuto": "4:14"
+      },
+      {
+       "quem": "vendedor",
+       "texto": "In fact, I can mention G4 Educação, not sure if you know them, they're already using Ramppy's tool.",
+       "minuto": "11:36"
+      }
+     ],
+     "para10": "You needed to explicitly tie your differentiator to the customer's decision criterion."
+    }
+   }
+  },
+  "objecoes": {
+   "nota": 9.4,
+   "criterios": {
+    "escuta_validacao": {
+     "nota": 9,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "Man, I'm going to be really honest with you.",
+       "minuto": "5:14"
+      },
+      {
+       "quem": "vendedor",
+       "texto": "Man, that concern makes total sense, I agree with you, I get it.",
+       "minuto": "9:22"
+      }
+     ],
+     "para10": "On at least one objection, you needed to dig deeper with an extra question before answering."
+    },
+    "confianca_resposta": {
+     "nota": 9,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "I need to show you that-- this personalized ROI projection I just put together for you.",
+       "minuto": "9:22"
+      },
+      {
+       "quem": "vendedor",
+       "texto": "we invested a lot to make this simulation as realistic as possible and we have-- it's already validated in the market.",
+       "minuto": "11:36"
+      }
+     ],
+     "para10": "You needed to reframe an objection as an advantage, or bring the proof that settled it, with the customer explicitly conceding the point."
+    },
+    "quebra_objecoes": {
+     "nota": 10,
+     "falas": [],
+     "para10": null
+    }
+   }
+  },
+  "encerramento": {
+   "nota": 8.5,
+   "criterios": {
+    "confirmacao_fit": {
+     "nota": 8,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "is it all m-- is it making sense, are you seeing how Ramppy could add value inside the, the-- inside the, uh, inside your company?",
+       "minuto": "12:59"
+      },
+      {
+       "quem": "cliente",
+       "texto": "Yes, I get it. For us, the main thing would be getting new hires ready faster and freeing up the managers to focus more on the operation.",
+       "minuto": "13:24"
+      }
+     ],
+     "para10": "You needed the customer to say, in his own words, why the solution works for him before the next step."
+    },
+    "aplicacao_cta": {
+     "nota": 9,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "what do you think, Thiago, about me booking an implementation for Thursday at 10 a.m. inside your plat-- inside your company?",
+       "minuto": "13:32"
+      },
+      {
+       "quem": "cliente",
+       "texto": "Deal, Thursday at ten works. I'll bring finance into this implementation.",
+       "minuto": "13:48"
+      }
+     ],
+     "para10": "You needed to agree on what each side brings to the next meeting and on the decision criterion."
+    }
+   }
+  }
+ },
+ "objecoes": [
+  {
+   "titulo": "Does the simulation reflect a real sale?",
+   "quebrada": true
+  },
+  {
+   "titulo": "We're in a cost-cutting period.",
+   "quebrada": true
+  },
+  {
+   "titulo": "Why not build a tool in-house?",
+   "quebrada": true
+  }
+ ],
+ "_origem": "Retrato da avaliação de exemplo (simulação real de Gabriel Gomide, nota 8,4), a mesma que o app serve em /exemplo/avaliacao. Falas exatas da transcrição; títulos das objeções resumidos.",
+ "consciencia": {
+  "inicial": 2,
+  "final": 5,
+  "subidas": [
+   {
+    "de": 2,
+    "para": 3,
+    "vendedor": "The new hires are never going to leave that more experienced guy's side and you're losing money, you're losing, uh, conversion",
+    "minuto": "2:00",
+    "cliente": "Yeah, when you put it that way, I can see we're throwing the new hires into the operation before they're ready. And the people who already sell well get stuck helping instead of chasing their own quota.",
+    "minutoCliente": "3:10"
+   },
+   {
+    "de": 3,
+    "para": 4,
+    "vendedor": "Our goal, our mission with the tool, is to train and upskill reps without taking up the manager's time",
+    "minuto": "3:39",
+    "cliente": "Go ahead and explain. But get straight to the point, Gabriel.",
+    "minutoCliente": "4:09"
+   },
+   {
+    "de": 4,
+    "para": 5,
+    "vendedor": "When they start selling, they're already able to hit a conversion rate of around 30%. I'm saying this based on a real case that happened with us.",
+    "minuto": "4:14",
+    "cliente": "Okay, that makes sense. If it can be tailored to our type of buyer and the situations the team runs into, then training stops being just a memorized script.",
+    "minutoCliente": "6:16"
+   }
+  ]
+ },
+ "caminho": {
+  "objecao": "Does the simulation reflect a real sale?",
+  "quebrada": true,
+  "passos": [
+   {
+    "passo": "Explain that the simulation was built from analyses of real sales and meetings with experts",
+    "feito": true,
+    "essencial": true
+   },
+   {
+    "passo": "Show that the exercise's objections and situations reflect the main questions and challenges of real buyers",
+    "feito": true,
+    "essencial": true
+   },
+   {
+    "passo": "Point out that the platform can be customized to the customer profile and the company's sales process",
+    "feito": true,
+    "essencial": true
+   },
+   {
+    "passo": "Mention that sales managers take an active part in the setup to make it match reality as closely as possible",
+    "feito": false,
+    "essencial": false
+   }
+  ]
+ }
+}

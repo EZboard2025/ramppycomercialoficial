@@ -90,10 +90,12 @@ const strings = {
   },
 };
 
-/** Vídeo do pilar no idioma da página (loop sem emenda, mudo). */
+/** Vídeo do pilar no idioma da página (loop sem emenda, mudo). aspect-[25/16] = 1600x1024 dos arquivos: sem
+ *  reservar a altura, o vídeo nasce com 150 px e cresce depois que o navegador já rolou até /#planos, e o
+ *  botão Créditos parava uma seção acima. Mesmo motivo no vídeo do Hero. */
 function PilarVideo({ pilar, locale }: { pilar: "contratacao" | "treinamento" | "acompanhamento"; locale: string }) {
   return (
-    <video key={locale} autoPlay loop muted playsInline className="w-full h-auto block rounded-2xl" preload="auto">
+    <video key={locale} autoPlay loop muted playsInline className="w-full h-auto aspect-[25/16] block rounded-2xl" preload="auto">
       <source src={`/videos/home-${pilar}-${locale}.mp4`} type="video/mp4" />
     </video>
   );

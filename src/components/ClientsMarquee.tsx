@@ -2,7 +2,6 @@
 
 import { LogoMarquee, type LogoItem } from "./PartnersMarquee";
 import { useLocale } from "@/i18n/LocaleContext";
-import { LANCAMENTO_DIAGNOSTICO } from "@/lib/lancamento";
 
 const labelByLocale = {
   pt: "Empresas que usam a Ramppy",
@@ -11,6 +10,11 @@ const labelByLocale = {
 };
 
 export const clientesLabel = labelByLocale;
+
+/** A faixa de clientes mora no topo do hero (no celular no lugar da pílula, no desktop acima das duas colunas). Nasceu
+ *  no lançamento do Diagnóstico, em português, e ficou depois dele (dono, 2026-12-02); no mesmo dia foi para o inglês
+ *  e o espanhol ("deixa o site atualizado em inglês e espanhol"). A chave fica para um idioma voltar à faixa de baixo. */
+export const faixaNoTopoDoHero = (locale: string) => ["pt", "en", "es"].includes(locale);
 
 // Os mesmos logos da página /diagnostico; a altura de cada um equilibra o peso visual entre eles.
 export const clientes: LogoItem[] = [
@@ -22,12 +26,12 @@ export const clientes: LogoItem[] = [
 ];
 
 /** Os clientes, logo acima dos parceiros; rola no sentido contrário para as duas faixas não parecerem uma só.
- *  No lançamento, no celular, a faixa sobe para o topo do hero (no lugar da pílula), então aqui some abaixo de md. */
+ *  Hoje ela mora no topo do hero nos três idiomas (`faixaNoTopoDoHero`), então aqui some. */
 export default function ClientsMarquee() {
   const locale = useLocale();
-  const noHero = LANCAMENTO_DIAGNOSTICO && locale === "pt";
+  const noHero = faixaNoTopoDoHero(locale);
   return (
-    <div className={noHero ? "hidden md:block" : undefined}>
+    <div className={noHero ? "hidden" : undefined}>
       <LogoMarquee label={labelByLocale[locale] ?? labelByLocale.pt} logos={clientes} reverso />
     </div>
   );

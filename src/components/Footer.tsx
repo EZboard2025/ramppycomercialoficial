@@ -19,6 +19,7 @@ const strings = {
     ],
     resourceItems: [
       { label: "Como funciona", href: "/como-funciona" },
+      { label: "Metodologia", href: "/metodologia" },
       { label: "Blog", href: "/blog" },
       { label: "Central de ajuda", href: "/ajuda" },
     ],
@@ -48,6 +49,7 @@ const strings = {
     ],
     resourceItems: [
       { label: "How it works", href: "/como-funciona" },
+      { label: "Methodology", href: "/metodologia" },
       { label: "Blog", href: "/blog" },
       { label: "Help center", href: "/ajuda" },
     ],
@@ -77,6 +79,7 @@ const strings = {
     ],
     resourceItems: [
       { label: "Cómo funciona", href: "/como-funciona" },
+      { label: "Metodología", href: "/metodologia" },
       { label: "Blog", href: "/blog" },
       { label: "Centro de ayuda", href: "/ajuda" },
     ],

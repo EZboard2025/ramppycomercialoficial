@@ -1,7 +1,27 @@
 [
   {
-    "slug": "gabriel-gomide-motion-design-ramppy",
+    "slug": "novidades-relatorio-da-simulacao",
     "featured": true,
+    "category": "Atualização",
+    "title": "Tem novidade na Ramppy: o relatório da simulação mudou",
+    "excerpt": "As novidades da Ramppy no fim de novembro: o relatório da simulação de cara nova, todas as simulações gravadas, a ligação que continua depois do sim e uma pergunta rápida enquanto a nota sai.",
+    "date": "2026-12-02",
+    "readTime": "2 min",
+    "image": "/images/blog-novidades-2026-11-capa.jpg",
+    "linkedinUrl": "",
+    "videos": [
+      {
+        "src": "/videos/blog/tem-novidade-na-ramppy-2026-11.mp4",
+        "poster": "/images/blog-novidades-2026-11.jpg",
+        "title": "Tem novidade na Ramppy",
+        "description": "As novidades da Ramppy em 47 segundos: o relatório da simulação de cara nova, as simulações gravadas, a ligação que continua depois do sim e a opinião na espera da nota.",
+        "duration": "PT47S"
+      }
+    ],
+    "content": "A Ramppy muda toda semana, e a partir de agora a gente vai mostrar isso aqui. Cada post de novidades traz um vídeo curto com as telas novas e o que mudou para quem usa a plataforma. Estas são as novidades do fim de novembro.\n\n[video:0]\n\n## O relatório da simulação ficou direto ao ponto\n\nAntes, era muito texto para achar o que importa. Agora, o que importa vem primeiro: a nota, o que decidiu a conversa e o próximo passo para o vendedor.\n\nE cada coisa tem o seu lugar. Metodologia, objeções, consciência do cliente, pontos fortes, o que melhorar e a transcrição ficam cada um na sua aba, e quem lê o relatório vai direto ao que quer ver.\n\n## Todas as simulações ficam gravadas\n\nToda simulação agora fica gravada. Na linha do tempo, clique em qualquer momento e ouça o que foi dito ali, com a transcrição ao lado.\n\nA linha do tempo também marca onde o cliente subiu de nível, onde levantou uma objeção e onde estão os pontos fortes e os pontos de melhoria. E dá para ver até onde o cliente chegou: de que nível de consciência ele partiu e em qual terminou a conversa.\n\n## Depois do sim, a ligação continua\n\nQuando o cliente sintético aceita, ele não desliga mais na hora. Ele fica na linha para o vendedor marcar o próximo passo, do jeito que acontece numa venda de verdade.\n\n## Sua opinião, na espera da nota\n\nEnquanto a nota sai, às vezes a gente pergunta como foi a simulação: uma nota de 1 a 5 e um comentário, que dá para escrever ou gravar por áudio. Dá para pular. As respostas chegam só para o time da Ramppy, nunca para o gestor, e é assim que a gente fica sabendo o que melhorar.\n\nTem mais vindo. Para acompanhar as próximas novidades, siga a Ramppy no Instagram, @ramppy.ai, e no LinkedIn."
+  },
+  {
+    "slug": "gabriel-gomide-motion-design-ramppy",
     "category": "Atualização",
     "title": "Gabriel Gomide começa no motion design com os vídeos da Ramppy",
     "excerpt": "Gabriel Gomide, cofundador da Ramppy, começou a fazer motion design. Os primeiros projetos: um vídeo explicativo de 44 segundos e A Ramppy numa frase, um vídeo narrado de 24 segundos.",

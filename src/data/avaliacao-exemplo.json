@@ -1,0 +1,299 @@
+{
+ "nota": 8.4,
+ "categorias": {
+  "abertura": {
+   "nota": 7,
+   "criterios": {
+    "apresentacao_clara": {
+     "nota": 7,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "Meu nome é Gabriel Gomide, eu sooou, ééé, da equipe comercial aqui da Ramppy e queria tááá te apresentando um pouquinho mais da plataforma.",
+       "minuto": "0:08"
+      }
+     ],
+     "para10": "Faltou um gancho específico ao cargo ou situação do cliente que ele reconhecesse na resposta."
+    },
+    "rapport_inicial": {
+     "nota": 7,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "Opa, Thiago, tudo certo?",
+       "minuto": "0:02"
+      },
+      {
+       "quem": "vendedor",
+       "texto": "Prazer em tá falando com você, tá?",
+       "minuto": "0:08"
+      }
+     ],
+     "para10": "Faltou o cliente relaxar a ponto de brincar ou abrir algo pessoal por causa da abordagem."
+    },
+    "objetivo_call": {
+     "nota": 7,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "uma reunião de alinhamentos aqui, vai ser mais ou menos uns 30 minutos, tá bom? Só pra eu conseguir te entender como que te ajudar de um, de um-- uma maneira melhor.",
+       "minuto": "0:26"
+      }
+     ],
+     "para10": "Faltou alinhar explicitamente a decisão esperada ao final e obter concordância verbal do cliente."
+    }
+   }
+  },
+  "qualificacao": {
+   "nota": 8,
+   "criterios": {
+    "perguntas_estrategicas": {
+     "nota": 8,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "Cê pode tááá me explicando como é que funciona o seu time comercial hoje?",
+       "minuto": "0:26"
+      },
+      {
+       "quem": "vendedor",
+       "texto": "Como é que funciona aaa parte de contratação hoje?",
+       "minuto": "0:57"
+      }
+     ],
+     "para10": "Faltou uma pergunta que levasse o cliente a enxergar o problema maior do que achava, com mudança explícita de visão."
+    },
+    "adaptacao_discurso": {
+     "nota": 8,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "Eu tô te perguntando isso justamente porque eu, como analista, enxerguei alguns gargalos na sua operação e eu queria ver se você concorda.",
+       "minuto": "2:00"
+      },
+      {
+       "quem": "vendedor",
+       "texto": "A Ramppy, ela é uma ferramenta de capacitação, que é o que eu acho que faz sentido completamente pra você.",
+       "minuto": "3:39"
+      }
+     ],
+     "para10": "Cada bloco do discurso partir das respostas do cliente, sem nenhum trecho de roteiro."
+    },
+    "conhecimento_icp": {
+     "nota": 8,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "minuto": "2:00",
+       "texto": "Cê tá entregando um playbook às vezes de 20, 25 páginas pro cara ver. Ele vai fazer aquilo mal feito e, na hora de aplicar, na call real, ele nem vai lembrar do que tava escrito."
+      }
+     ],
+     "para10": "Faltaram referências cirúrgicas a KPIs ou atores internos específicos do segmento."
+    },
+    "sinais_interesse": {
+     "nota": 8,
+     "falas": [
+      {
+       "quem": "cliente",
+       "texto": "Pode explicar. Mas vai direto ao ponto, Gabriel.",
+       "minuto": "4:09"
+      },
+      {
+       "quem": "cliente",
+       "texto": "Faz sentido olhar retorno, sim. Hoje eu preciso ver claramente o que muda na conversão e no tempo que o gestor gasta treinando.",
+       "minuto": "7:08"
+      }
+     ],
+     "para10": "Faltou nomear explicitamente um sinal em voz alta e obter confirmação do cliente."
+    }
+   }
+  },
+  "solucao": {
+   "nota": 9,
+   "criterios": {
+    "conexao_dor_beneficio": {
+     "nota": 9,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "A Ramppy, ela é uma ferramenta de capacitação... treinar e capacitar vendedores sem gastar tempo do gestor... trazer conversão maior no final de integração.",
+       "minuto": "3:39"
+      },
+      {
+       "quem": "cliente",
+       "texto": "Vejo como isso pode tirar parte do peso do onboarding e deixar o pessoal mais preparado antes de ir pra operação.",
+       "minuto": "6:40"
+      }
+     ],
+     "para10": "Faltou o cliente dizer com as próprias palavras que a solução serve exatamente para o caso dele antes do próximo passo."
+    },
+    "argumentos_valor": {
+     "nota": 9,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "Eu falo isso baseado eeem um case real que aconteceu com a gente.",
+       "minuto": "4:14"
+      },
+      {
+       "quem": "vendedor",
+       "texto": "Inclusive, eu posso te citar o G4 Educação, não sei se você conhece, tá utilizando já a ferramenta da Ramppy.",
+       "minuto": "11:36"
+      }
+     ],
+     "para10": "Faltou conectar explicitamente o diferencial ao critério de decisão do cliente."
+    }
+   }
+  },
+  "objecoes": {
+   "nota": 9.4,
+   "criterios": {
+    "escuta_validacao": {
+     "nota": 9,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "Cara, eu vou ser muito sincero com você.",
+       "minuto": "5:14"
+      },
+      {
+       "quem": "vendedor",
+       "texto": "Cara, faz total sentido essa preocupação, eu concordo com você, entendo.",
+       "minuto": "9:22"
+      }
+     ],
+     "para10": "Faltou aprofundar com uma pergunta extra antes de responder em pelo menos uma objeção."
+    },
+    "confianca_resposta": {
+     "nota": 9,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "Eu preciso te apresentar que-- essa expectativa de ROI personalizado que eu acabei de fazer pra você.",
+       "minuto": "9:22"
+      },
+      {
+       "quem": "vendedor",
+       "texto": "a gente investiu muito pra deixar essa simulação o mais realista possível e a gente tem-- ela jáé validada no mercado.",
+       "minuto": "11:36"
+      }
+     ],
+     "para10": "Faltou reframar uma objeção como vantagem ou trazer a prova que fechou o assunto com concessão explícita do cliente."
+    },
+    "quebra_objecoes": {
+     "nota": 10,
+     "falas": [],
+     "para10": null
+    }
+   }
+  },
+  "encerramento": {
+   "nota": 8.5,
+   "criterios": {
+    "confirmacao_fit": {
+     "nota": 8,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "tá tudo f-- tá fazendo sentido, cê tá entendendo como que a Ramppy poderia agregar dentro da, da-- dentro daaa, ééé, dentro da empresa de vocês?",
+       "minuto": "12:59"
+      },
+      {
+       "quem": "cliente",
+       "texto": "Sim, entendi. Pra gente, o principal seria acelerar o preparo de quem entra e liberar os gestores pra focar mais na operação.",
+       "minuto": "13:24"
+      }
+     ],
+     "para10": "Faltou o cliente dizer com as próprias palavras por que a solução serve para ele antes do próximo passo."
+    },
+    "aplicacao_cta": {
+     "nota": 9,
+     "falas": [
+      {
+       "quem": "vendedor",
+       "texto": "que que você acha, Thiago, de euuu deixar marcado na quinta-feira, às 10h, uma implementação dentro da sua plata-- dentro da sua empresa?",
+       "minuto": "13:32"
+      },
+      {
+       "quem": "cliente",
+       "texto": "Fechado, quinta às dez funciona. Vou envolver o financeiro nessa implementação.",
+       "minuto": "13:48"
+      }
+     ],
+     "para10": "Faltou combinar o que cada um leva para o próximo encontro e o critério de decisão."
+    }
+   }
+  }
+ },
+ "objecoes": [
+  {
+   "titulo": "A simulação reflete uma venda de verdade?",
+   "quebrada": true
+  },
+  {
+   "titulo": "Estamos num período de corte de gastos.",
+   "quebrada": true
+  },
+  {
+   "titulo": "Por que não construir uma ferramenta internamente?",
+   "quebrada": true
+  }
+ ],
+ "_origem": "Retrato da avaliação de exemplo (simulação real de Gabriel Gomide, nota 8,4), a mesma que o app serve em /exemplo/avaliacao. Falas exatas da transcrição; títulos das objeções resumidos.",
+ "consciencia": {
+  "inicial": 2,
+  "final": 5,
+  "subidas": [
+   {
+    "de": 2,
+    "para": 3,
+    "vendedor": "Os novos nunca vão sair do pé daquele cara mais experiente eee cê tá perdendo dinheiro, cê tá perdeno, ééé, conversão",
+    "minuto": "2:00",
+    "cliente": "É, quando você coloca desse jeito, dá pra ver que a gente tá jogando os novos na operação antes de estarem prontos. E quem já vende bem fica preso ajudando, em vez de tocar a própria meta.",
+    "minutoCliente": "3:10"
+   },
+   {
+    "de": 3,
+    "para": 4,
+    "vendedor": "O nosso objetivo, a nossa missão com a ferramenta, é treinar e capacitar vendedores sem gastar tempo do gestor",
+    "minuto": "3:39",
+    "cliente": "Pode explicar. Mas vai direto ao ponto, Gabriel.",
+    "minutoCliente": "4:09"
+   },
+   {
+    "de": 4,
+    "para": 5,
+    "vendedor": "Quando eles começam a vender, eles já conseguem atingir uma conversão de mais ou menos 30%. Eu falo isso baseado eeem um case real que aconteceu com a gente.",
+    "minuto": "4:14",
+    "cliente": "Tá, faz sentido. Se dá pra ajustar ao nosso tipo de comprador e às situações que o time enfrenta, aí o treino deixa de ser só roteiro decorado.",
+    "minutoCliente": "6:16"
+   }
+  ]
+ },
+ "caminho": {
+  "objecao": "A simulação reflete uma venda de verdade?",
+  "quebrada": true,
+  "passos": [
+   {
+    "passo": "Explicar que a simulação foi construída a partir de análises de vendas reais e reuniões com especialistas",
+    "feito": true,
+    "essencial": true
+   },
+   {
+    "passo": "Mostrar que as objeções e situações do exercício refletem as principais dúvidas e desafios dos compradores reais",
+    "feito": true,
+    "essencial": true
+   },
+   {
+    "passo": "Apresentar que a plataforma permite personalização conforme o perfil do cliente e o processo de venda da empresa",
+    "feito": true,
+    "essencial": true
+   },
+   {
+    "passo": "Citar que gestores de vendas participam ativamente da configuração para garantir máxima aderência à realidade",
+    "feito": false,
+    "essencial": false
+   }
+  ]
+ }
+}

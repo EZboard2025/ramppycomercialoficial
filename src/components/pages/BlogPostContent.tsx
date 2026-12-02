@@ -56,6 +56,8 @@ type Post = {
 
 /** Um parágrafo "[video:N]" no conteúdo põe ali o vídeo N de `post.videos`. */
 const VIDEO_MARKER = /^\[video:(\d+)\]$/;
+/** Um parágrafo "## Título" vira um subtítulo (as novidades da semana separam cada mudança assim). */
+const HEADING_MARKER = /^## (.+)$/;
 
 export default function BlogPostContent({ post }: { post: Post }) {
   const locale = useLocale();
@@ -119,6 +121,14 @@ export default function BlogPostContent({ post }: { post: Post }) {
                       <video src={video.src} poster={video.poster} title={video.title} controls playsInline preload="metadata" className="w-full h-auto block" />
                     </div>
                   ) : null;
+                }
+                const heading = paragraph.match(HEADING_MARKER);
+                if (heading) {
+                  return (
+                    <h2 key={idx} className="font-[var(--font-fustat)] text-2xl md:text-[28px] font-semibold leading-snug tracking-[-0.02em] text-teal-dark mt-12 mb-4">
+                      {heading[1]}
+                    </h2>
+                  );
                 }
                 return (
                   <p key={idx} className="text-lg text-text-secondary leading-relaxed mb-6">
