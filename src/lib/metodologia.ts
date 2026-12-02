@@ -13,7 +13,10 @@ import type { Locale } from "@/i18n/LocaleContext";
  * (public/exemplo/avaliacao/, gerado no repositório do app por scripts/exemplo-avaliacao/build.mjs) e abre num
  * iframe do mesmo domínio. Dono, 2026-12-02: "não pode abrir na ramppy.site, tem que ser na própria ramppy.com".
  */
-export const AVALIACAO_EXEMPLO_URL = "/exemplo/avaliacao/index.html";
+export const AVALIACAO_EXEMPLO_URL =
+  // A Vercel serve o index.html da pasta em /exemplo/avaliacao (o caminho com "index.html" dá 404 lá); o servidor de
+  // desenvolvimento do Next só acha o arquivo pelo nome completo.
+  process.env.NODE_ENV === "production" ? "/exemplo/avaliacao" : "/exemplo/avaliacao/index.html";
 
 /** Foto do relatório de exemplo (a tela real, em português). */
 export const AVALIACAO_EXEMPLO_FOTO = "/images/metodologia/avaliacao-exemplo.jpg";
