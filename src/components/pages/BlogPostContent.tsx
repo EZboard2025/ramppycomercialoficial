@@ -1,5 +1,6 @@
 "use client";
 
+import type React from "react";
 import SectionWrapper from "@/components/SectionWrapper";
 import CTA from "@/components/CTA";
 import ImageGallery from "@/components/blog/ImageGallery";
@@ -60,6 +61,25 @@ type Post = {
 const VIDEO_MARKER = /^\[video:(\d+)\]$/;
 /** Um parágrafo "## Título" vira um subtítulo (as novidades da semana separam cada mudança assim). */
 const HEADING_MARKER = /^## (.+)$/;
+/** "[texto](https://...)" dentro de um parágrafo vira link (o @ramppy.ai e o LinkedIn no fim das novidades). */
+const LINK_MARKER = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
+
+function withLinks(text: string) {
+  const parts: React.ReactNode[] = [];
+  let last = 0;
+  for (const m of text.matchAll(LINK_MARKER)) {
+    const at = m.index ?? 0;
+    if (at > last) parts.push(text.slice(last, at));
+    parts.push(
+      <a key={at} href={m[2]} target="_blank" rel="noopener noreferrer" className="text-primary-green font-medium hover:underline">
+        {m[1]}
+      </a>
+    );
+    last = at + m[0].length;
+  }
+  parts.push(text.slice(last));
+  return parts;
+}
 
 export default function BlogPostContent({ post }: { post: Post }) {
   const locale = useLocale();
@@ -143,7 +163,7 @@ export default function BlogPostContent({ post }: { post: Post }) {
                 }
                 return (
                   <p key={idx} className="text-lg text-text-secondary leading-relaxed mb-6">
-                    {paragraph}
+                    {withLinks(paragraph)}
                   </p>
                 );
               })}
