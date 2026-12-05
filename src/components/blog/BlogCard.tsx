@@ -25,6 +25,7 @@ type Article = {
   date: string;
   readTime: string;
   image?: string;
+  author?: { name: string };
 };
 
 export default function BlogCard({ article }: { article: Article }) {
@@ -57,6 +58,12 @@ export default function BlogCard({ article }: { article: Article }) {
           </p>
 
           <div className="flex items-center gap-3 text-xs text-text-secondary/70 mt-auto pt-4 border-t border-border-light">
+            {article.author && (
+              <>
+                <span>{article.author.name}</span>
+                <span className="w-1 h-1 bg-text-secondary/30 rounded-full" />
+              </>
+            )}
             <span>{formattedDate}</span>
             <span className="w-1 h-1 bg-text-secondary/30 rounded-full" />
             <span>{article.readTime} {t.readTimeSuffix}</span>

@@ -51,6 +51,8 @@ type Post = {
   images?: string[];
   /** Pessoa de quem o post fala: vira um cartão no fim do texto. */
   about?: { name: string; role: string; image?: string; url?: string };
+  /** Quem assina o post: nome e foto no topo, ao lado da data. */
+  author?: { name: string; role: string; image?: string; url?: string; avatar?: string };
   videos?: { src: string; poster?: string; title: string }[];
 };
 
@@ -71,7 +73,7 @@ export default function BlogPostContent({ post }: { post: Post }) {
         <div className="py-16 md:py-24">
           <div className="max-w-3xl mx-auto">
             {/* Header */}
-            <a href={blogHref} className="inline-flex items-center gap-2 text-sm text-text-secondary hover:text-primary-green transition-colors mb-8">
+            <a href={blogHref} className="flex w-fit items-center gap-2 text-sm text-text-secondary hover:text-primary-green transition-colors mb-8">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M19 12H5" />
                 <path d="M12 19l-7-7 7-7" />
@@ -86,6 +88,15 @@ export default function BlogPostContent({ post }: { post: Post }) {
             <h1 className="font-[var(--font-fustat)] text-[32px] md:text-[44px] font-semibold leading-[115%] tracking-tight text-teal-dark mb-4">
               {post.title}
             </h1>
+
+            {post.author && (
+              <a href={post.author.url} target="_blank" rel="noopener noreferrer" className="flex w-fit items-center gap-3 mb-3 text-[15px] font-medium text-teal-dark hover:text-primary-green transition-colors">
+                {(post.author.avatar || post.author.image) && (
+                  <img src={post.author.avatar || post.author.image} alt={post.author.name} className="w-9 h-9 rounded-full object-cover" />
+                )}
+                {post.author.name}
+              </a>
+            )}
 
             <div className="flex items-center gap-4 text-sm text-text-secondary mb-10">
               <span>{formattedDate}</span>

@@ -83,6 +83,12 @@ export function articlePersonLd(person?: PostPerson) {
   };
 }
 
+/** Autor do Article no schema.org: a pessoa que assina o post (`author` no JSON), senão a Ramppy. */
+export function articleAuthorLd(author?: PostPerson) {
+  if (!author) return { "@type": "Organization", name: "Ramppy" };
+  return articlePersonLd(author);
+}
+
 /** Vídeos do post como VideoObject, para aparecerem na busca de vídeos. */
 export function articleVideosLd(videos: PostVideo[] | undefined, uploadDate: string) {
   return videos?.map((v) => ({

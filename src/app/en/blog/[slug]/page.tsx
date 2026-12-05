@@ -4,7 +4,7 @@ import PageShell from "@/components/PageShell";
 import BlogPostContent from "@/components/pages/BlogPostContent";
 import posts from "@/data/blog-posts.json";
 import JsonLd from "@/components/JsonLd";
-import { articlePersonLd, articleVideosLd, buildMetadata, SITE_URL } from "@/lib/seo";
+import { articleAuthorLd, articlePersonLd, articleVideosLd, buildMetadata, SITE_URL } from "@/lib/seo";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -41,7 +41,7 @@ export default async function Page({ params }: Props) {
     datePublished: post.date,
     dateModified: post.date,
     inLanguage: "pt-BR",
-    author: { "@type": "Organization", name: "Ramppy" },
+    author: articleAuthorLd(post.author),
     about: articlePersonLd(post.about),
     video: articleVideosLd(post.videos, post.date),
     publisher: {
