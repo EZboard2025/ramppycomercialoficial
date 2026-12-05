@@ -1,7 +1,34 @@
 [
   {
-    "slug": "novidades-nicolly-no-relatorio",
+    "slug": "a-ramppy-mudou",
     "featured": true,
+    "category": "Atualização",
+    "title": "A Ramppy que você conheceu mudou",
+    "excerpt": "A Ramppy de hoje: a simulação virou uma ligação de verdade, com zero latência, o treino virou jornada, cada ligação vira uma avaliação e a contratação é por link.",
+    "date": "2026-12-05",
+    "readTime": "2 min",
+    "image": "/images/blog-a-ramppy-mudou-capa.jpg",
+    "linkedinUrl": "",
+    "author": {
+      "name": "Gabriel Gomide",
+      "role": "Cofundador da Ramppy",
+      "image": "/images/gabriel-gomide-praia.jpg",
+      "avatar": "/images/gabriel-gomide-avatar.jpg",
+      "url": "https://www.linkedin.com/in/gabriel-gomide-922694365/"
+    },
+    "videos": [
+      {
+        "src": "/videos/blog/a-ramppy-mudou.mp4",
+        "poster": "/images/blog-a-ramppy-mudou.jpg",
+        "title": "A Ramppy que você conheceu mudou",
+        "description": "O que mudou na Ramppy em 45 segundos: a ligação com zero latência, a jornada do time, a avaliação de cada ligação e a contratação por link.",
+        "duration": "PT45S"
+      }
+    ],
+    "content": "Quem treinou com a Ramppy no começo lembra: o vendedor apertava um botão para falar e esperava a resposta do cliente. A Ramppy de hoje é outra, e o vídeo mostra o que mudou em 45 segundos.\n\n[video:0]\n\n## Uma ligação de verdade, com zero latência\n\nAntes, o vendedor apertava para falar e esperava a resposta. Agora é uma ligação de verdade: o cliente sintético responde na hora, e dá até para interromper, como numa conversa com um cliente real.\n\n## O treino virou uma jornada\n\nO gestor define e configura a jornada do time, fase por fase, e cada fase só abre quando o vendedor bate a meta. O placar da turma mostra quem está na frente.\n\n## Cada ligação vira uma avaliação\n\nNo fim de cada ligação sai a avaliação: a nota, o porquê da nota, como o vendedor lidou com cada objeção e até onde o cliente avançou no nível de consciência.\n\n## Para contratar, é só mandar um link\n\nO candidato recebe um link e faz a mesma ligação que o time treina. As notas chegam numa lista só, e você compara os candidatos lado a lado.\n\n## Quem já treina com a Ramppy\n\nO G4 Educação e a Allu já treinam os times com a Ramppy. Só falta a sua empresa.\n\nPara acompanhar as próximas novidades, siga a Ramppy no Instagram, [@ramppy.ai](https://www.instagram.com/ramppy.ai), e no [LinkedIn](https://www.linkedin.com/company/108633945/)."
+  },
+  {
+    "slug": "novidades-nicolly-no-relatorio",
     "category": "Atualização",
     "title": "Tem novidade na Ramppy: a Nicolly no relatório",
     "excerpt": "As novidades da Ramppy nesta semana: a Nicolly dentro do relatório da simulação, a nota de cada fase do time nas Jornadas, a trilha do vendedor de cara nova, personas a partir de 15 anos, duplicar persona e o microfone testado antes da ligação.",
