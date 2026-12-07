@@ -1,7 +1,34 @@
 [
   {
-    "slug": "a-ramppy-mudou",
+    "slug": "processo-seletivo-na-ramppy",
     "featured": true,
+    "category": "Atualização",
+    "title": "Como funciona o processo seletivo na Ramppy",
+    "excerpt": "Em um minuto: você monta o cenário, manda o link, o candidato faz uma reunião de vendas inteira por voz e você recebe a nota, escuta a ligação e compara quem vai para a entrevista.",
+    "date": "2026-12-07",
+    "readTime": "2 min",
+    "image": "/images/blog-processo-seletivo-capa.jpg",
+    "linkedinUrl": "",
+    "author": {
+      "name": "Gabriel Gomide",
+      "role": "Cofundador da Ramppy",
+      "image": "/images/gabriel-gomide-praia.jpg",
+      "avatar": "/images/gabriel-gomide-avatar.jpg",
+      "url": "https://www.linkedin.com/in/gabriel-gomide-922694365/"
+    },
+    "videos": [
+      {
+        "src": "/videos/blog/processo-seletivo-na-ramppy.mp4",
+        "poster": "/images/blog-processo-seletivo.jpg",
+        "title": "Como funciona o processo seletivo na Ramppy",
+        "description": "O processo seletivo da Ramppy em um minuto: o grupo de contratação, o link para o candidato, a reunião de vendas por voz, a avaliação, a gravação e a comparação dos candidatos.",
+        "duration": "PT62S"
+      }
+    ],
+    "content": "Na entrevista, o candidato conta como vende. No processo seletivo da Ramppy, ele vende antes da entrevista: faz uma reunião de vendas inteira com um cliente sintético, e você contrata quem já viu vender. O vídeo mostra como funciona em um minuto.\n\n[video:0]\n\n## Você monta o cenário\n\nVocê cria um grupo de contratação e escolhe o cliente sintético que o candidato vai atender. Na mesma ficha, ajusta o resto: se o cliente traz uma cortina de fumaça ou uma condição, o que o candidato lê antes e como a conversa vira nota.\n\n## É só mandar o link\n\nA mensagem para o candidato já vem pronta. Ele abre uma página cem por cento personalizável, com o logo e as cores da sua empresa, e vê com quem vai falar e qual é o objetivo da conversa.\n\n## Uma reunião inteira, por voz\n\nO candidato faz a reunião de vendas do começo ao fim, por voz, direto do navegador.\n\n## A nota, o porquê e a ligação\n\nQuando ele desliga, a avaliação chega para você: a nota e o porquê, em cada parte da venda. E você escuta a ligação: clica em qualquer momento e ouve como o candidato respondeu.\n\n## Compare antes da entrevista\n\nTodos os candidatos entram numa lista, que você ordena pela nota. Depois, compara lado a lado quem vai para a entrevista.\n\nPara acompanhar as próximas novidades, siga a Ramppy no Instagram, [@ramppy.ai](https://www.instagram.com/ramppy.ai), e no [LinkedIn](https://www.linkedin.com/company/108633945/)."
+  },
+  {
+    "slug": "a-ramppy-mudou",
     "category": "Atualização",
     "title": "A Ramppy que você conheceu mudou",
     "excerpt": "A Ramppy de hoje: a simulação virou uma ligação de verdade, com zero latência, o treino virou jornada, cada ligação vira uma avaliação e a contratação é por link.",
