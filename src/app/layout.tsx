@@ -4,6 +4,7 @@ import "./globals.css";
 import { SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/seo";
 import LangAttr from "@/components/LangAttr";
 import BackToTop from "@/components/BackToTop";
+import Indicacao from "@/components/Indicacao";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -61,6 +62,7 @@ export default function RootLayout({
       </head>
       <body className="font-[var(--font-inter-tight)]">
         <LangAttr />
+        <Indicacao />
         {children}
         <BackToTop />
         <Script id="ms-clarity" strategy="afterInteractive">

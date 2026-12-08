@@ -100,14 +100,17 @@ const labels = {
   pt: {
     plans: "Créditos",
     cta: "Marcar teste grátis",
+    whatsapp: "Olá, quero marcar um teste grátis da Ramppy",
   },
   en: {
     plans: "Credits",
     cta: "Book free trial",
+    whatsapp: "Hi, I'd like to book a free trial of Ramppy",
   },
   es: {
     plans: "Créditos",
     cta: "Prueba gratis",
+    whatsapp: "Hola, quiero agendar una prueba gratis de Ramppy",
   },
 };
 
@@ -198,6 +201,7 @@ export default function Navbar() {
   const isAnyOpen = openMenu !== null;
   const homeHref = localizeHref(locale, "/");
   const plansHref = localizeHref(locale, "/#planos");
+  const testeHref = `https://wa.me/5531995525157?text=${encodeURIComponent(lbl.whatsapp)}`;
 
   return (
     <>
@@ -214,7 +218,9 @@ export default function Navbar() {
               <img src="/images/Logo Moderna Verde branco (1).png" alt="Ramppy" className="h-7 object-contain" />
             </a>
             <a
-              href={plansHref}
+              href={testeHref}
+              target="_blank"
+              rel="noopener noreferrer"
               className="font-[var(--font-fustat)] text-xs font-semibold px-4 py-2.5 rounded-full bg-primary-green text-white hover:bg-green-dark transition-all duration-300 inline-flex items-center gap-1.5"
             >
               {lbl.cta}
@@ -323,7 +329,9 @@ export default function Navbar() {
           <div className="relative inline-flex shrink-0 ml-1 rounded-full p-[2px] overflow-hidden">
             <div className="absolute inset-0 glow-ring-bg animate-spin-slow" aria-hidden="true" />
             <a
-              href={plansHref}
+              href={testeHref}
+              target="_blank"
+              rel="noopener noreferrer"
               className="relative font-[var(--font-fustat)] text-[13px] font-semibold px-5 py-2.5 rounded-full bg-primary-green text-white hover:bg-green-dark transition-all duration-300"
             >
               {lbl.cta}
