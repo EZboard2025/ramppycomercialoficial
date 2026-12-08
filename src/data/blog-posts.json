@@ -1,7 +1,34 @@
 [
   {
-    "slug": "processo-seletivo-na-ramppy",
+    "slug": "novidades-visao-da-turma-nas-jornadas",
+    "category": "Atualização",
+    "title": "Tem novidade na Ramppy: a visão da turma nas Jornadas",
+    "excerpt": "As novidades da Ramppy: as Jornadas abrem na visão da turma, com um cartão por fase, a fase aberta mostra as três melhores e as três piores notas, o resultado fala do objetivo da fase e o relatório ganhou uma versão melhor para o celular.",
+    "date": "2026-12-08",
+    "readTime": "2 min",
+    "image": "/images/blog-novidades-2026-12-turma-capa.jpg",
+    "linkedinUrl": "",
+    "author": {
+      "name": "Gabriel Gomide",
+      "role": "Cofundador da Ramppy",
+      "image": "/images/gabriel-gomide-perfil.jpg",
+      "avatar": "/images/gabriel-gomide-avatar-centro.jpg",
+      "url": "https://www.linkedin.com/in/gabriel-gomide-922694365/"
+    },
     "featured": true,
+    "videos": [
+      {
+        "src": "/videos/blog/tem-novidade-na-ramppy-2026-12-turma.mp4",
+        "poster": "/images/blog-novidades-2026-12-turma.jpg",
+        "title": "Tem novidade na Ramppy: a visão da turma nas Jornadas",
+        "description": "As novidades da Ramppy: as Jornadas abrem na visão da turma, com um cartão por fase, a fase aberta mostra as três melhores e as três piores notas, o resultado fala do objetivo da fase e o relatório ganhou uma versão melhor para o celular.",
+        "duration": "PT44S"
+      }
+    ],
+    "content": "Tem novidade na Ramppy. Melhoramos a visualização das Jornadas, o resultado da simulação passou a falar do objetivo da fase e o relatório ganhou uma versão melhor para o celular. Veja no vídeo e, logo abaixo, o que mudou em cada parte.\n\n[video:0]\n\n## As Jornadas abrem na visão da turma\n\nAo abrir uma jornada, você já vê a turma inteira: um cartão por fase, com a nota do time, quantos vendedores já fizeram e o ponto mais fraco naquela fase.\n\nDá para bater o olho e saber onde o time está bem e em que fase ele trava.\n\n## Abriu a fase, as três melhores e as três piores notas\n\nCada fase abre numa folha própria. Nela aparecem as três melhores e as três piores notas, e logo abaixo o time inteiro, da maior nota para a menor.\n\n## O resultado fala do objetivo da fase\n\nNem toda simulação existe para fechar a venda. Por isso o resultado agora diz o que aconteceu com o objetivo daquela fase: alcançou, o cliente adiou, não alcançou ou não terminou.\n\n## O relatório ganhou uma versão melhor para o celular\n\nNo celular, as páginas do relatório ficam numa barra embaixo, e os momentos da simulação aparecem em lista, para ouvir cada um.\n\nTem mais vindo. Para acompanhar as próximas novidades, siga a Ramppy no Instagram, [@ramppy.ai](https://www.instagram.com/ramppy.ai), e no [LinkedIn](https://www.linkedin.com/company/108633945/)."
+  },
+  {
+    "slug": "processo-seletivo-na-ramppy",
     "category": "Atualização",
     "title": "Como funciona o processo seletivo na Ramppy",
     "excerpt": "Em um minuto: você monta o cenário, manda o link, o candidato faz uma reunião de vendas inteira por voz e você recebe a nota, escuta a ligação e compara quem vai para a entrevista.",
