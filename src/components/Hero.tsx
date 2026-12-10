@@ -110,7 +110,7 @@ const strings = {
       ["Aumente a", "sua ", "conversão."],
       ["Contrate quem", "vende ", "mais."],
       ["Treine melhor.", "Venda ", "mais."],
-      ["Antes de contratar,", "veja ", "vender."],
+      ["Teste antes", "de ", "contratar."],
     ] as const,
     h1DesktopVariants: [
       ["Aumente a ", "conversão", " do seu ", "time comercial."],
@@ -231,7 +231,9 @@ export default function Hero() {
         {/* No lançamento o texto fica no meio da altura do vídeo (as quatro frases têm 2 linhas, nada pula) */}
         <div className={`flex flex-col lg:flex-row items-start ${lancamento ? "lg:items-center" : ""} gap-10 md:gap-8 lg:gap-[5%]`}>
           {/* Left: Text Content */}
-          <div className={`lg:w-[33%] xl:w-[33%] shrink-0 mt-[10px] md:mt-0 ${faixaNoTopo ? "lg:pt-[2vw]" : ""}`}>
+          {/* w-full + min-w-0: sem isso o carrossel de logos esticava a coluna (1253 px num celular de 390) e o título
+              nunca quebrava: a frase mais longa saía pela direita (dono, 2026-12-10). */}
+          <div className={`w-full min-w-0 lg:w-[33%] xl:w-[33%] shrink-0 mt-[10px] md:mt-0 ${faixaNoTopo ? "lg:pt-[2vw]" : ""}`}>
             {/* No celular: o carrossel de clientes no lugar da pílula (no desktop ele fica no topo do hero, acima) */}
             {faixaNoTopo && (
               <div className="md:hidden mb-11">
@@ -253,7 +255,7 @@ export default function Hero() {
             </div>
 
             {/* H1 */}
-            <h1 className="font-[var(--font-fustat)] text-[52px] md:text-[42px] lg:text-[3.5vw] xl:text-[3.75vw] font-semibold leading-[105%] tracking-[-0.03em] md:tracking-[-0.05em] text-teal-dark mt-4 md:mt-0 lg:w-[42vw] xl:w-[42vw] lg:relative lg:z-10 min-h-[2.1em] md:min-h-[2.1em]">
+            <h1 className="font-[var(--font-fustat)] text-[min(52px,13.3vw)] md:text-[42px] lg:text-[3.5vw] xl:text-[3.75vw] font-semibold leading-[105%] tracking-[-0.03em] md:tracking-[-0.05em] text-teal-dark mt-4 md:mt-0 lg:w-[42vw] xl:w-[42vw] lg:relative lg:z-10 min-h-[2.1em] md:min-h-[2.1em]">
               <span className="md:hidden">
                 {mobile.typed[0]}
                 {mobile.typed[0].length === mobile.segments[0].length && <br />}
