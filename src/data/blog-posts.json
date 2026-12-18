@@ -1,5 +1,33 @@
 [
   {
+    "slug": "novidades-nicolly-monta-a-plataforma",
+    "category": "Atualização",
+    "title": "Tem novidade na Ramppy: a Nicolly monta a plataforma com você",
+    "excerpt": "As novidades da Ramppy: a Nicolly monta a plataforma com você e só manda para o time quando você salva, um PDF da empresa vira um plano em etapas, as Reuniões chegaram em beta, as Jornadas buscam uma pessoa pelo nome, a ligação ganhou som e o relatório mostra o porquê de cada nota.",
+    "date": "2026-12-18",
+    "readTime": "2 min",
+    "image": "/images/blog-novidades-2026-12-nicolly-capa.jpg",
+    "linkedinUrl": "",
+    "author": {
+      "name": "Gabriel Gomide",
+      "role": "Cofundador da Ramppy",
+      "image": "/images/gabriel-gomide-perfil.jpg",
+      "avatar": "/images/gabriel-gomide-avatar-centro.jpg",
+      "url": "https://www.linkedin.com/in/gabriel-gomide-922694365/"
+    },
+    "featured": true,
+    "videos": [
+      {
+        "src": "/videos/blog/tem-novidade-na-ramppy-2026-12-nicolly.mp4",
+        "poster": "/images/blog-novidades-2026-12-nicolly.jpg",
+        "title": "Tem novidade na Ramppy: a Nicolly monta a plataforma com você",
+        "description": "As novidades da Ramppy: a Nicolly monta a plataforma com você e só manda para o time quando você salva, um PDF da empresa vira um plano em etapas, as Reuniões chegaram em beta, as Jornadas buscam uma pessoa pelo nome, a ligação ganhou som e o relatório mostra o porquê de cada nota.",
+        "duration": "PT46S"
+      }
+    ],
+    "content": "Tem novidade na Ramppy. A Nicolly passou a montar a plataforma com você, as Reuniões chegaram em beta, e as Jornadas, a ligação e o relatório ganharam novidades. Veja no vídeo e, logo abaixo, o que mudou em cada parte.\n\n[video:0]\n\n## A Nicolly monta a plataforma com você\n\nPeça à Nicolly o que você quer montar, como uma trilha, uma persona ou uma objeção. Ela monta e mostra num cartão o que vai criar.\n\nNada vai para o time até você clicar em Salvar no cartão.\n\n## Um PDF vira a plataforma\n\nMandou o PDF da empresa? A Nicolly lê o arquivo e monta tudo em três etapas: primeiro os dados da empresa, os objetivos e as objeções, depois as personas e, por fim, a trilha.\n\nVocê salva uma etapa e segue para a próxima. Se quiser, ela também guarda o arquivo na base de documentos da empresa.\n\n## Chegaram as Reuniões, em beta\n\nSuba o vídeo, o áudio ou a transcrição de uma reunião de verdade e receba a mesma avaliação das simulações, com a nota geral e as cinco categorias.\n\nComo está em beta, a avaliação de reuniões reais ainda está sendo ajustada.\n\n## O histórico de cada pessoa\n\nNas Jornadas, busque uma pessoa pelo nome ou pelo e-mail e veja o histórico dela em todas as trilhas: a nota média, como foi em cada jornada e todas as simulações que ela fez.\n\n## A ligação ganhou som\n\nA simulação agora toca um som quando o cliente atende e outro quando ele desliga, como numa ligação de verdade.\n\n## O porquê de cada nota\n\nNo relatório, clique numa categoria para ver o porquê da nota, critério por critério, com o trecho da conversa que pesou. E dá para baixar a gravação da simulação.\n\nTem mais vindo. Para acompanhar as próximas novidades, siga a Ramppy no Instagram, [@ramppy.ai](https://www.instagram.com/ramppy.ai), e no [LinkedIn](https://www.linkedin.com/company/108633945/)."
+  },
+  {
     "slug": "novidades-visao-da-turma-nas-jornadas",
     "category": "Atualização",
     "title": "Tem novidade na Ramppy: a visão da turma nas Jornadas",
@@ -15,7 +43,6 @@
       "avatar": "/images/gabriel-gomide-avatar-centro.jpg",
       "url": "https://www.linkedin.com/in/gabriel-gomide-922694365/"
     },
-    "featured": true,
     "videos": [
       {
         "src": "/videos/blog/tem-novidade-na-ramppy-2026-12-turma.mp4",
